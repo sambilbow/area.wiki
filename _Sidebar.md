@@ -1,5 +1,5 @@
 # `area~` wiki 
-* [Home](https://www.github.com/sambilbow/area/wiki/Home)
+* [Getting Started](https://www.github.com/sambilbow/area/wiki/)
 
 ## Checking
 * [Software Requirements](https://www.github.com/sambilbow/area/wiki/Software-Requirements)
