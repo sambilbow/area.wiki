@@ -1,4 +1,4 @@
-# `area~` wiki 
+# `area~` Guide 
 * [Getting Started](https://www.github.com/sambilbow/area/wiki/)
 
 ## Checking
