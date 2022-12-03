@@ -1,3 +1,3 @@
-test
+[test](/home)
 test
 test3
