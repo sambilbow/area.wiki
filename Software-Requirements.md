@@ -1,5 +1,4 @@
-
-## Software Requirements
+## Compatibility
   - Tested with macOS 10.15 (Catalina)
   - Tested with Max 8.0.8
   - Tested with LeapMotion SDK 2.3.0
