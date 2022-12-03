@@ -10,3 +10,5 @@ The area~ system, which stands loosely for ‘augmented reality environmental au
 - The blending of real and virtual auditory environments to create a third, augmented environment that was greater in experiential nature than the sum of its parts (not simply a combinatorial layering)
 - The ability to spectromorphologically manipulate sounds in real-time in this third environment with the body
 - The potential for creating believable illusions of real-world sound sources from these manipulated and spatialised virtual sounds.
+
+To get started with `area~`, follow the guide shown on the sidebar of this page.
