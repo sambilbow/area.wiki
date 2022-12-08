@@ -16,7 +16,12 @@
 | AD0/SDO  | None                       |
 | INT      | GPIO19                     |
 
-<img align="center" src="soldering.png" width=400>
+| Soldering in Progress  | Fritzing Schematic (from /pcb/)                  |
+|----------|----------------------------|
+| <img align="center" src="soldering.png" width=400>      | <img align="center" src="circuit-fritzing.png" width=400>                        |
+
+
+
 
 ## Battery Connections
 1. Connect the battery shield to the ESP32
