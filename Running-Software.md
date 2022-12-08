@@ -4,7 +4,7 @@
 3. The wearable IMU / bone conduction headphones are on, connected to the host computer, and transmitting data.
 4. The bone conduction headphones are selected as the audio output in Max's audio options
 
-## Running the patch
+## Max 8 patch
 1. Open `area~.maxpat` in Max 8
 2. Connect to the appropriate serial device
    1. Leave presenter view (cmd-option-e)

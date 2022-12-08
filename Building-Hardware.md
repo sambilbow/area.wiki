@@ -38,7 +38,7 @@
 4. Flash the ESP32 via USB (you will require your ESP32's Arduino Library, as well as esptool installed).
 
 
-## Headphone / Wearable setup
+## Headphones / Wearable
 1. Place circuit inside a wearable pouch - I used a belt pouch for a PDA I found online
 2. Orient circuit so that USB B Micro on the Battery Shield is accessible for charging.
 3. Connect the IMU to the bone conduction headphones. I did this via velcro, so that it was somewhat adjustable while using.
