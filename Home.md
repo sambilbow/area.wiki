@@ -35,4 +35,4 @@ To get started with `area~`, follow the guide shown on the sidebar of this page.
 ## Citation
 Bilbow, S. (2021). The area~ System: Exploring Real and Virtual Environments Through Gestural Ambisonics and Audio Augmented Reality. Sonic Scope: New Approaches to Audiovisual Culture. https://doi.org/10.21428/66f840a4.b74711a8
 
-or [with BibTeX](citation.bib)
+or [with BibTeX](https://raw.githubusercontent.com/sambilbow/area/main/docs/citation.bib)
