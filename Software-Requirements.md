@@ -1,10 +1,11 @@
-## Install
-- Download the repository as a zip or via `git clone https://github.com/sambilbow/area` in your terminal emulator (you will need `git-lfs` installed to do this due to the size of `test.wav`)
-
 ## Compatibility
 - Tested with macOS 10.15 (Catalina)
 - Tested with Max 8.0.8
 - Tested with LeapMotion SDK 2.3.0
+
+## Installation
+- Download the repository as a zip or via `git clone https://github.com/sambilbow/area` in your terminal emulator (you will need `git-lfs` installed to do this due to the size of `test.wav`)
+
 ## Max 8
   ### Abstractions Included
 - `nodelooper.mxo` (looping patch using on [karma~](https://github.com/rconstanzo/karma))

@@ -4,6 +4,7 @@
 ## Checking
 * [Software Requirements](https://www.github.com/sambilbow/area/wiki/Software-Requirements)
   * [Compatibility](https://github.com/sambilbow/area/wiki/Software-Requirements#compatibility)
+  * [Installation](https://github.com/sambilbow/area/wiki/Software-Requirements#installation)
   * [Max 8](https://github.com/sambilbow/area/wiki/Software-Requirements#max-8)
   * [Plugins](https://github.com/sambilbow/area/wiki/Software-Requirements#plugins)
 * [Hardware Requirements](https://www.github.com/sambilbow/area/wiki/Hardware-Requirements)
