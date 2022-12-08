@@ -16,9 +16,9 @@
 | AD0/SDO  | None                       |
 | INT      | GPIO19                     |
 
-| Soldering in Progress  | Fritzing Schematic (from /pcb/)                  |
+| Soldering in Progress  | Fritzing Schematic from /area/pcb/  |
 |----------|----------------------------|
-| <img align="center" src="soldering.png" width=400>      | <img align="center" src="circuit-fritzing.png" width=400>                        |
+| <img align="center" src="soldering.png" width=400>      | [<img align="center" src="circuit-fritzing.png" width=400>](https://raw.githubusercontent.com/wiki/sambilbow/area/circuit-fritzing.png)                        |
 
 
 
