@@ -37,7 +37,7 @@
 
 ## Arduino Sketch
 `under (re)construction`
-1. Due to data corruption, the actual sketch has been lost. It drew on [this](https://github.com/kriswiner/MPU9250/blob/master/MPU9250BasicAHRS.ino) sketch by Kris Winer, that uses open source sensor fusion algorithms to increase the stability and accuracy of the sensor. Adapting the sketch involved removing redundant measurements from the serial print calls. At a later date I may have time to create the sketch again.
+1. Due to data corruption, the actual sketch has been lost. It drew on [this](https://github.com/kriswiner/ESP32/blob/master/MPU9250_MS5637/MPU9250_MS5637_AHRS.ino) sketch by Kris Winer, that uses open source sensor fusion algorithms to increase the stability and accuracy of the sensor. Adapting the sketch involved removing redundant measurements from the serial print calls. At a later date I may have time to create the sketch again.
 2. The only data needed from the IMU is the head rotation. This can tested by sending all three rotation values via Serial, rotating your head whilst the sensor is attached to the bone condudction headphones, and selecting the measurement which corresponds with the axis that experiences the largest delta.
 3. The sketch used the onboard Bluetooth capabilities of the ESP32 to send the serial data via BT.
 4. Flash the ESP32 via USB (you will require your ESP32's Arduino Library, as well as esptool installed).
