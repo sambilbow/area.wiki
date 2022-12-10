@@ -21,7 +21,7 @@
    4. Notification Level `[slider]`
    5. Main Level `[slider]`
    6. Check the RØDE Plugin to ensure signal from the microphone is being received
-   7. (optional) If not using a microphone, toggle on the test.wav
+   7. (optional) If not using a microphone, place an ambisonic file called `test.wav` in project root folder, and toggle on `Use Test Track [x]`
 4. Turn on the function toggles 
    1. `[x] Gestures`
    2. `[x] Visualiser` (optional)
