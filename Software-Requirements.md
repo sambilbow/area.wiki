@@ -4,7 +4,10 @@
 - Tested with LeapMotion SDK 2.3.0
 
 ## Installation
-- Download the repository as a zip or via `git clone https://github.com/sambilbow/area` in your terminal emulator (you will need `git-lfs` installed to do this due to the size of `test.wav`)
+- Download the repository as a zip or 
+- `git clone https://github.com/sambilbow/area` in your terminal emulator. 
+  - ~~You will need `git-lfs` installed to do this due to the size of `test.wav`~~ 
+  - `test.wav` deprecated due to lfs pricing. Contact me if you require an ambisonic test file, or download one online (e.g. [link](https://www.ambisonictoolkit.net/download/recordings/))
 
 ## Max 8
   ### Abstractions Included
